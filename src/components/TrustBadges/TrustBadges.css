@@ -1,0 +1,34 @@
+.trust-badges-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-2);
+  margin-top: var(--spacing-6);
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--spacing-4);
+}
+
+.secure-badge {
+  font-size: 0.85rem;
+  color: var(--color-success);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.trust-links {
+  display: flex;
+  gap: var(--spacing-2);
+  font-size: 0.75rem;
+  color: var(--color-text-tertiary);
+}
+
+.trust-links a {
+  color: var(--color-text-secondary);
+  text-decoration: underline;
+}
+
+.trust-links a:hover {
+  color: var(--color-text-primary);
+}

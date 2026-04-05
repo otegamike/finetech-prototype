@@ -1,0 +1,46 @@
+.wallet-form-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+  align-items: center;
+  padding: var(--spacing-8) 0;
+}
+
+.wallet-options {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: var(--spacing-4);
+}
+
+.wallet-btn {
+  width: 100%;
+  padding: var(--spacing-4);
+  border-radius: var(--radius-md);
+  font-size: 1.25rem;
+  font-weight: 600;
+  transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+.wallet-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.apple-pay {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.google-pay {
+  background-color: #ffffff;
+  color: #4285F4;
+  border: 1px solid #e5e7eb;
+}
+
+.wallet-fallback-text {
+  text-align: center;
+  font-size: 0.85rem;
+  margin-top: var(--spacing-4);
+  color: var(--color-text-secondary);
+}

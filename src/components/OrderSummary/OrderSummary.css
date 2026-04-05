@@ -1,0 +1,129 @@
+.order-summary-container {
+  display: flex;
+  flex-direction: column;
+  padding-right: 0;
+}
+
+@media (min-width: 768px) {
+  .order-summary-container {
+    padding-top: var(--spacing-8);
+  }
+}
+
+.order-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+  margin-bottom: var(--spacing-10);
+}
+
+.brand-logo {
+  width: 32px;
+  height: 32px;
+  background-color: var(--color-text-primary);
+  color: var(--color-bg-primary);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+
+.brand-name {
+  font-weight: 600;
+  font-size: 1.125rem;
+}
+
+.order-details {
+  margin-bottom: var(--spacing-8);
+}
+
+.plan-name {
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-2);
+}
+
+.plan-description {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.pricing-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+  margin-bottom: var(--spacing-6);
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+}
+
+.discount-row {
+  color: var(--color-success);
+  font-weight: 500;
+}
+
+.discount-input-group {
+  display: flex;
+  gap: var(--spacing-2);
+  margin-bottom: var(--spacing-2);
+}
+
+.discount-input {
+  flex: 1;
+  padding: var(--spacing-3) var(--spacing-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  transition: all var(--transition-fast);
+}
+
+.discount-input:focus {
+  border-color: var(--color-border-focus);
+  box-shadow: var(--shadow-glow);
+}
+
+.apply-btn {
+  padding: 0 var(--spacing-4);
+  background-color: var(--color-bg-tertiary);
+  color: var(--color-text-primary);
+  font-weight: 500;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+}
+
+.apply-btn:hover {
+  background-color: #e2e8f0;
+}
+
+.divider {
+  height: 1px;
+  background-color: var(--color-border);
+  margin: var(--spacing-6) 0;
+}
+
+.total-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 1.125rem;
+}
+
+.final-total {
+  font-size: 2rem;
+  font-weight: 700;
+  transition: transform 300ms ease, opacity 300ms ease, color 300ms ease;
+}
+
+.final-total.animating {
+  opacity: 0;
+  transform: translateY(-20px) scale(0.95);
+  color: var(--color-success);
+}
